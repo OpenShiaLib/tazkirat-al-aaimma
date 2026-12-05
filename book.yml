@@ -1,0 +1,20 @@
+slug: tazkirat-al-aaimma
+source_id: 19099
+source_key: "19099-fa-tazkerat-alaeme"
+title:
+  original: "تذکرة الائمة معصومین علیهم السلام"
+  en: "Tazkirat al-Aaimma"
+author:
+  original: "محمدباقر بن محمدتقی علامه مجلسی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
