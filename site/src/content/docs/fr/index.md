@@ -1,14 +1,21 @@
 ---
-title: "tazkirat-al-aaimma"
+title: "Tazkirat al-Aaimma"
 description: "Cette langue n'est pas encore traduite."
 template: splash
+prev: false
+next: false
 hero:
-  title: "tazkirat-al-aaimma"
-  tagline: "Cette langue n'est pas encore traduite."
+  title: "Tazkirat al-Aaimma"
 ---
-# tazkirat-al-aaimma
 
-> **Cette langue n'est pas encore traduite.**
->
-> [Lire le texte original](../ar/)
+<div class="eshia-stub-card">
+  <p>Cette langue n'est pas encore traduite.</p>
+  <a class="eshia-primary-btn" href="../fa/">Lire le texte original</a>
+</div>
 
+<nav class="eshia-lang-bar" aria-label="Langues disponibles">
+  <p class="eshia-lang-bar-title">Langues disponibles</p>
+  <div class="eshia-lang-pills">
+    <a class="eshia-lang-pill" dir="rtl" href="../fa/">فارسی</a>
+  </div>
+</nav>

@@ -1,14 +1,21 @@
 ---
-title: "tazkirat-al-aaimma"
+title: "Tazkirat al-Aaimma"
 description: "यह भाषा अभी अनूदित नहीं हुई है।"
 template: splash
+prev: false
+next: false
 hero:
-  title: "tazkirat-al-aaimma"
-  tagline: "यह भाषा अभी अनूदित नहीं हुई है।"
+  title: "Tazkirat al-Aaimma"
 ---
-# tazkirat-al-aaimma
 
-> **यह भाषा अभी अनूदित नहीं हुई है।**
->
-> [मूल पाठ पढ़ें](../ar/)
+<div class="eshia-stub-card">
+  <p>यह भाषा अभी अनूदित नहीं हुई है।</p>
+  <a class="eshia-primary-btn" href="../fa/">मूल पाठ पढ़ें</a>
+</div>
 
+<nav class="eshia-lang-bar" aria-label="उपलब्ध भाषाएँ">
+  <p class="eshia-lang-bar-title">उपलब्ध भाषाएँ</p>
+  <div class="eshia-lang-pills">
+    <a class="eshia-lang-pill" dir="rtl" href="../fa/">فارسی</a>
+  </div>
+</nav>
